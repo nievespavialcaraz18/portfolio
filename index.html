@@ -177,9 +177,10 @@
                     </li>
                 </ul>
                 <form class="contact__form" action="https://formspree.io/f/xkjwgdyg" method="POST">
-                    <input type="text" placeholder="Subject" class="contact__input" name="subject" id="contact-subject">
+                    <input type="text" placeholder="Email" class="contact__input" name="email" id="contact-email" required>
+                    <input type="text" placeholder="Subject" class="contact__input" name="subject" id="contact-subject" required>
                     <textarea placeholder="Message" rows="10" class="contact__textarea" name="body"
-                        id="contact-body"></textarea>
+                        id="contact-body" required></textarea>
                     <button class="contact__button button" type="submit">Send <i class="ti ti-send"></i></button>
                 </form>
             </div>
